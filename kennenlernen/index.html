@@ -282,6 +282,21 @@ body{background:var(--papier)}
 .kl-datenhinweis .kl-extern{font-size:0.85rem}
 .kl-bestand{margin-top:26px;font-size:0.95rem;color:var(--tinte-soft)}
 .kl-bestand a{color:var(--waldgruen);font-weight:600}
+.kl-frage{font-family:'Spectral',serif;font-size:1.35rem;line-height:1.45;color:var(--tinte);margin:0 0 14px}
+.kl-block{margin:0 0 40px}
+.kl-block h2{font-family:'Spectral',serif;font-weight:500;font-size:1.5rem;line-height:1.3;color:var(--tinte);margin-bottom:12px}
+.kl-block p{font-size:1.05rem;line-height:1.75;color:var(--tinte-soft)}
+.kl-ich{margin-top:44px;padding-top:36px;border-top:1px solid var(--tinte-line)}
+.kl-ich-kopf{display:flex;gap:20px;align-items:flex-start}
+.kl-ich-kopf img{width:120px;height:150px;flex:none;border-radius:12px;object-fit:cover;object-position:50% 20%}
+.kl-zitat{margin:22px 0 26px;padding-left:18px;border-left:3px solid var(--waldgruen);font-family:'Spectral',serif;font-style:italic;font-size:1.15rem !important;color:var(--tinte) !important}
+.kl-stimme{margin:0 0 16px;background:var(--offwhite);border:1px solid var(--tinte-line);border-radius:12px;padding:18px 20px}
+.kl-stimme blockquote{margin:0 0 8px;font-size:1rem;line-height:1.65;color:var(--tinte)}
+.kl-stimme figcaption{font-size:0.85rem;color:var(--tinte-mute)}
+.kl-stimme figcaption span{color:var(--waldgruen);letter-spacing:1px}
+.kl-note{font-size:0.9rem !important;color:var(--tinte-mute) !important}
+@media(min-width:901px){.kl-box{position:sticky;top:110px}}
+@media(max-width:560px){.kl-ich-kopf{flex-direction:column}.kl-ich-kopf img{width:110px;height:138px}}
 @media(max-width:900px){.kl{padding:110px 0 60px}.kl-grid{grid-template-columns:1fr;gap:36px}.kl-box{padding:26px 20px}}
 </style>
 <!-- GoatCounter: anonymer Seitenzähler, keine Cookies, keine personenbezogenen
@@ -331,16 +346,29 @@ body{background:var(--papier)}
         <div class="kl-wer"><img src="/nicole_lurz_portrait.jpg" alt="Nicole Lurz" width="72" height="72" /><div><div class="k-eyebrow">Erster Schritt</div><span>mit Nicole Lurz</span></div></div>
         <h1>Kostenfreies <em>Kennenlerngespräch</em></h1>
         <div class="kl-pills"><span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>15 Minuten</span><span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>per Telefon</span><span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v9H5v-9M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg>kostenfrei</span></div>
-        <p class="kl-lede">Sie haben die Möglichkeit, mir in Ruhe Ihre Fragen zu stellen, und wir schauen, ob mein Ansatz zu Ihnen passt.</p>
-        <a href="#kalender" class="k-btn kl-jump" data-kl-laden>Freien Termin auswählen</a>
+        <p class="kl-frage">Sie haben Beschwerden, die nicht weggehen, oder eine Diagnose und wollen verstehen, was dahintersteckt?</p>
+        <p class="kl-lede">Sie haben die Möglichkeit, mir in Ruhe Ihre Fragen zu stellen, und wir schauen, ob mein Ansatz zu Ihnen passt. Nach den 15 Minuten wissen Sie, wie Ihr erster Schritt bei mir aussehen würde.</p>
+        <a href="#kalender" class="k-btn kl-jump" data-kl-laden>Ich suche mir einen Termin aus</a>
+        <div class="kl-block">
+          <h2>„Alles unauffällig“, und trotzdem geht es Ihnen nicht gut?</h2>
+          <p>Bei den meisten Frauen, die zu mir kommen, sind die Beschwerden schon länger da oder es gibt plötzlich eine Diagnose. Manche waren schon bei mehreren Spezialisten und haben jedes Mal gehört, dass alles unauffällig ist. Ihre Diagnose und Ihre Beschwerden nehme ich ernst und lese sie als Signale Ihres Körpers, weil bei den meisten Frauen mehreres zusammenhängt.</p>
+        </div>
         <div class="kl-schritte">
           <h2>So läuft das Gespräch</h2>
           <ol>
             <li>Sie erzählen mir kurz, was Sie gerade beschäftigt.</li>
             <li>Ich erkläre Ihnen, wie ich arbeite.</li>
-            <li>Sie entscheiden in Ruhe, ob Sie weitermachen möchten.</li>
+            <li>Sie entscheiden in Ruhe, wie Sie weitermachen möchten.</li>
           </ol>
-          <p class="kl-hinweis">Eine Einschätzung Ihrer Beschwerden bekommen Sie danach im <a href="/termin-ablauf/">CheckIn</a>.</p>
+        </div>
+        <div class="kl-block kl-ich">
+          <h2>Mit wem Sie sprechen</h2>
+          <div class="kl-ich-kopf"><img src="/nicole_lurz_portrait.jpg" alt="Nicole Lurz in ihrer Praxis" width="120" height="150" loading="lazy" />
+          <p>Ich bin Nicole Lurz und habe seit 2012 meine eigene Naturheilpraxis in Wiesloch. Seitdem habe ich mehr als 1.500 Patienten begleitet, vor allem Frauen mit Themen rund um Hormone, Schilddrüse, Darm, Wechseljahre und Autoimmunerkrankungen.</p></div>
+          <p class="kl-zitat">Ich gebe Ihnen keinen Plan, den Sie blind abarbeiten. Ich möchte, dass Sie selbst gute Entscheidungen für Ihren Körper treffen können. Das Lenkrad halten Sie.</p>
+          <figure class="kl-stimme"><blockquote>„Frau Lurz ist in punkto Frauengesundheit aus meiner Erfahrung sehr zu empfehlen. (…) Sie ist kompetent und ich fühle mich bei ihr sehr gut aufgehoben.“</blockquote><figcaption>Bewertung auf ProvenExpert · 27.07.2024 <span aria-label="5 von 5 Sternen">★★★★★</span></figcaption></figure>
+          <figure class="kl-stimme"><blockquote>„Die Behandlung bei Frau Lurz ist sehr professionell und trotzdem sehr persönlich. (…) Sie hat ein enormes Wissen. Ich gehe sehr gerne zu Ihr.“</blockquote><figcaption>Bewertung auf ProvenExpert · 31.07.2024 <span aria-label="5 von 5 Sternen">★★★★★</span></figcaption></figure>
+          <p class="kl-note">5,0 von 5 auf ProvenExpert</p>
         </div>
         <p class="kl-ort"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Naturheilpraxis Nicole Lurz, Hauptstr. 73, 69168 Wiesloch</p>
       </div>
